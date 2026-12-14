@@ -1,0 +1,15 @@
+node_modules/
+/frontend/dist/
+/frontend/build/
+/frontend/coverage/
+
+.env
+.env.*
+!.env.example
+
+*.log
+.DS_Store
+
+# Local practice instructions
+/AGENTS.md
+/ZADANI.md
